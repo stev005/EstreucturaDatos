@@ -1,0 +1,69 @@
+package newpage;
+
+public class arbol { //ACME
+    
+    // Atributos
+    double height = 2.5;          // en metros
+    String decoration = "Luces y Esferas";
+    int giftCount = 10;           // cantidad de regalos debajo
+    boolean starOnTop = true;     // si tiene estrella en la punta
+    String color = "Verde";
+    
+    // Constructor
+    public arbol(){
+    }
+    
+    // Métodos de acceso (getters y setters)
+    public double getHeight() {
+        return height;
+    }
+
+    public void setHeight(double height) {
+        this.height = height;
+    }
+
+    public String getDecoration() {
+        return decoration;
+    }
+
+    public void setDecoration(String decoration) {
+        this.decoration = decoration;
+    }
+
+    public int getGiftCount() {
+        return giftCount;
+    }
+
+    public void setGiftCount(int giftCount) {
+        this.giftCount = giftCount;
+    }
+
+    public boolean isStarOnTop() {
+        return starOnTop;
+    }
+
+    public void setStarOnTop(boolean starOnTop) {
+        this.starOnTop = starOnTop;
+    }
+
+    public String getColor() {
+        return color;
+    }
+
+    public void setColor(String color) {
+        this.color = color;
+    }
+    
+    // Métodos propios
+    public void shine(){
+        System.out.println("El árbol de navidad brilla con " + decoration + " ✨");
+    }
+    
+    public void showGifts(){
+        System.out.println("Hay " + giftCount + " regalos debajo del árbol 🎁");
+    }
+}
+
+
+
+
